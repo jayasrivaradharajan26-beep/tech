@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Company - Categories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e6b3ff;
+    padding: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 50px;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    width: 40%;
+}
+
+.search-box input {
+    border: none;
+    width: 100%;
+    outline: none;
+}
+
+.nav-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links .active {
+    color: blue;
+    font-weight: bold;
+}
+
+.register-btn {
+    padding: 7px 15px;
+    background: #00d12e;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.title {
+    font-size: 35px;
+    margin: 40px 20px;
+    font-weight: bold;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.p-title {
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+.price {
+    font-size: 17px;
+}
+
+.buy {
+    margin-top: 8px;
+    background: #00d12e;
+    padding: 6px 20px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.rating {
+    margin-top: 5px;
+    color: gold;
+}
+
+/* FOOTER */
+.footer {
+    background: #eaff69;
+    padding: 40px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.footer-grid h4 {
+    margin-bottom: 10px;
+}
+
+.f-logo img {
+    width: 60px;
+}
+
+.social {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 22px;
+}
+   
+</style>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/tech logo.png" alt="logo">
+            <span>Tech Company</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <span class="icon">🔍</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#" class="active">Product</a>
+            <a href="#">Service</a>
+            <a href="#">Contact</a>
+            <a href="#">Blogs</a>
+        </nav>
+
+        <button class="register-btn">Register</button>
+    </header>
+
+    <!-- TITLE -->
+    <h2 class="title">Categories</h2>
+
+    <!-- PRODUCT GRID -->
+    <section class="products">
+
+        <!-- 1–21 Products -->
+        <div class="card">
+        <img src="images/iphone.png"><p class="p-title">Mobile</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/laptop.png"><p class="p-title">Laptop</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/tablet.png"><p class="p-title">Tablet</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/headphone.png"><p class="p-title">Headphones</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/refrigator.png"><p class="p-title">Refrigerator</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/washing .png"><p class="p-title">Washing Machine</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/smart.png"><p class="p-title">Watch</p><p class="price">$ 2000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/game.png"><p class="p-title">Game Mauves</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/circle.png"><p class="p-title">Vacuum Cleaner</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/microwave.png"><p class="p-title">Microwaves</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/coffee.png"><p class="p-title">Coffee Maker</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/dish washer.png"><p class="p-title">Dishwasher</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/ac.png"><p class="p-title">Cool AC</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/speaker.png"><p class="p-title">Big Bluetooth Speaker</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/power.png"><p class="p-title">Power Bank</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/buds.png"><p class="p-title">Air Buds</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/camera.png"><p class="p-title">CCTV Camera</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+        <div class="card"><img src="images/system.png"><p class="p-title">Monitor</p><p class="price">$ 35000</p><button class="buy">Buy Now</button><p class="rating">⭐⭐⭐⭐⭐</p></div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+
+            <div class="f-logo">
+                <img src="images/tech logo.png">
+                <h3>Tech Company</h3>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <p>About US</p>
+                <p>Services</p>
+                <p>Community</p>
+                <p>Testimonial</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Help Center</p>
+                <p>Webinars</p>
+                <p>Feedback</p>
+            </div>
+
+            <div>
+                <h4>Links</h4>
+                <p>Course</p>
+                <p>Service</p>
+                <p>All in one</p>
+            </div>
+
+            <div>
+                <h4>Contact US</h4>
+                <p>📞 +917789879034</p>
+                <p>✉️ nazer2000@gmail</p>
+            </div>
+        </div>
+
+        <div class="social">
+            <span>🌐</span>
+            <span>🐦</span>
+            <span>💼</span>
+            <span>📸</span>
+        </div>
+    </footer>
+
+<script src="script.js">
+ console.log("Categories Page Loaded");
+   </script>
+
+</body>
+</html>

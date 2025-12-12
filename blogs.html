@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Company Blogs</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #000;
+        }
+
+        /* Header */
+        header {
+            background-color: #d6aaff;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        header .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: 500;
+        }
+
+        header .search-cart {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        header .search-cart input[type="text"] {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        header .search-cart button,
+        header .search-cart .register-btn {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        header .register-btn {
+            background-color: #39ff14;
+            font-weight: bold;
+        }
+
+        /* Main Content */
+        main {
+            padding: 20px;
+        }
+
+        main h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .blog-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .blog-card {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #1abc9c;
+            color: #000;
+            flex-wrap: wrap;
+        }
+
+        .blog-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .blog-card .blog-text {
+            flex: 1;
+        }
+
+        .blog-card h2 {
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .blog-card p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+       .footer{
+    background:#e8ff63;
+    padding:40px;
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.footer-col{
+    display:flex;
+    flex-direction:column;
+}
+
+.footer-col a{
+    text-decoration:none;
+    margin-bottom:8px;
+    color:#000;
+}
+
+.footer-logo{
+    width:70px;
+}
+
+.social-row{
+    background:#fff;
+    text-align:center;
+    padding:15px;
+}
+
+.social-row i{
+    font-size:25px;
+    margin:0 10px;
+}
+ </style>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/tech logo.png" alt="Logo">
+            <span>Tech Company</span>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Product</a>
+            <a href="#">Service</a>
+            <a href="#">Contact</a>
+            <a href="#">Blogs</a>
+        </nav>
+        <div class="search-cart">
+            <input type="text" placeholder="Search For">
+            <button>🔍</button>
+            <button>🛒</button>
+            <button class="register-btn">Register</button>
+        </div>
+    </header>
+
+    <main>
+        <h1>Blogs</h1>
+        <div class="blog-container">
+            <div class="blog-card">
+                <img src="images/hardware.png" alt="Hardware">
+                <div class="blog-text">
+                    <h2>Hardware Meets Elegance</h2>
+                    <p><b>Performance:</b> Powered by Snapdragon 8 Elite, up to 16GB RAM, 1TB storage.</p>
+                    <p><b>Displays:</b> 7-inch main + 4.5-inch cover screen, 165Hz refresh rate.</p>
+                    <p><b>Design:</b> Vegan leather, Alcantara, titanium hinge, IP48 rated.</p>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="images/ai.png" alt="AI Features">
+                <div class="blog-text">
+                    <h2>Smart Features Go Mainstream</h2>
+                    <p>Powerful AI features with Moto AI, Google Gemini, Meta AI, Perplexity tools. Includes Look & Talk, Image Studio, Playlist Studio.</p>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="images/pic.png" alt="Camera">
+                <div class="blog-text">
+                    <h2>Camera That Sees Clearly</h2>
+                    <p>Three 50 MP lenses, AI-enhanced modes like Group Shot and Action Shot for versatility.</p>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="images/artifical .png" alt="Power">
+                <div class="blog-text">
+                    <h2>Power & Privilege</h2>
+                    <p><b>Charging:</b> 68W wired & 30W wireless (charger not included).</p>
+                    <p><b>Updates:</b> Software support: 3 years of updates, lags behind leaders.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+ <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-left">
+            <img src="images/tech logo.png" class="footer-logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <a href="#">About US</a>
+            <a href="#">Services</a>
+            <a href="#">Community</a>
+            <a href="#">Testimonial</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <a href="#">Help Center</a>
+            <a href="#">Webians</a>
+            <a href="#">Feedback</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <a href="#">Course</a>
+            <a href="#">Service</a>
+            <a href="#">All in one</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact US</h3>
+            <p>📞 +917798879034</p>
+            <p>📧 nazer2000@gmail</p>
+        </div>
+
+    </footer>
+
+    <div class="social-row">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+    </div>
+
+</body>
+</html>

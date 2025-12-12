@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Tech Company</title>
+<link rel="stylesheet" href="about.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* HEADER */
+.header {
+  background: #e7b2fc;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 10px;
+}
+
+.logo {
+  width: 60px;
+}
+
+.company-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.search-box {
+  width: 180px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.register {
+  background: #22c55e;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+}
+
+/* NAVBAR */
+.navbar {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navbar a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 15px;
+  color: black;
+  font-weight: 600;
+}
+
+.navbar a.active {
+  color: #ff6600;
+  border-bottom: 2px solid #ff6600;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  padding: 40px 20px;
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.profile {
+  width: 180px;
+  height: 150px;
+  border-radius: 6px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.card p {
+  line-height: 1.4;
+}
+
+/* CARD COLORS */
+.purple { background: #d7a4ff; }
+.peach  { background: #ffc999; }
+.yellow { background: #eaff8f; }
+
+/* FOOTER */
+footer {
+    background: #dfff4f;
+    padding: 40px 50px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-logo img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+</style>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="top">
+    <img src="images/tech logo.png" class="logo">
+    <div class="company-name">Tech Company</div>
+
+    <input type="text" class="search-box" placeholder="Search For">
+    <button class="icon">🔍</button>
+
+    <button class="icon">🛒</button>
+    <button class="icon">🔔</button>
+    <button class="register">Register</button>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About Us</a>
+    <a href="#">Product</a>
+    <a href="#">Service</a>
+    <a href="#">Contact</a>
+    <a href="#">Blogs</a>
+  </nav>
+</header>
+
+<!-- ================= PAGE TITLE ================= -->
+<section class="heading"></section>
+
+<!-- ================= ABOUT CARDS ================= -->
+<section class="about-section">
+
+  <!-- CARD 1 -->
+  <div class="card purple">
+    <img src="images/writing.png" class="profile">
+    <div class="content">
+      <h2>Amanda Faulkner (New Zealand)</h2>
+      <p>“My Apple Watch kept sending alerts that my resting heart rate was way higher than normal...”</p>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card peach">
+    <img src="images/women.png" class="profile">
+    <div class="content">
+      <h2>Sneha Saha (Delhi, India)</h2>
+      <p>“If the Apple Watch had not alerted me of the serious condition around midnight...”</p>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card yellow">
+    <img src="images/working.png" class="profile">
+    <div class="content">
+      <h2>Frank Haggerty (New Jersey, USA)</h2>
+      <p>“Quite frankly, had I not had the watch on, I wouldn’t be sitting here today...”</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            <img src="images/tech logo.png" alt="Logo">
+            <h2>Tech Company</h2>
+        </div>
+    <div class="footer-col">
+            <h3>Company</h3>
+            <p>About Us</p>
+            <p>Services</p>
+            <p>Community</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Webinars</p>
+            <p>Feedback</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <p>Courses</p>
+            <p>Service</p>
+            <p>All in one</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Us</h3>
+            <p>+91 7788989034</p>
+            <p>nazer2000@gmail.com</p>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

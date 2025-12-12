@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brands - Tech Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial;
+    background: #ffffff;
+}
+
+/* NAVBAR */
+nav {
+    width: 100%;
+    background: #eac1ff;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 55px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.nav-links a.active {
+    color: #ff008c;
+    border-bottom: 2px solid #ff008c;
+    padding-bottom: 4px;
+}
+
+.register-btn {
+    background: #00b347;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+}
+
+/* TITLE */
+.main-title {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.section-title {
+    margin-left: 40px;
+    margin-top: 50px;
+    font-size: 23px;
+}
+
+/* BRAND GRID */
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 20px 50px;
+}
+
+.brand-grid img {
+    width: 160px;
+    display: block;
+    margin: auto;
+}
+
+/* FOOTER */
+footer {
+    background: #e4ff57;
+    margin-top: 60px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo img {
+    width: 60px;
+}
+</style>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <img src="images/tech logo.png" alt="Logo">
+            <span>Tech Company</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="brands.html" class="active">Brands</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button class="register-btn">Register</button>
+    </nav>
+
+    <!-- MAIN TITLE -->
+    <h1 class="main-title">All Brands Are Available</h1>
+
+    <!-- MOBILE BRANDS -->
+    <h2 class="section-title">Mobiles Brands</h2>
+
+    <div class="brand-grid">
+        <img src="images/vivo.png">
+        <img src="images/realme.png">
+        <img src="images/mi.png">
+        <img src="images/apple.png">
+        <img src="images/oppo.png">
+        <img src="images/infix.png">
+        <img src="images/sus.png">
+        <img src="images/oneplus.png">
+        <img src="images/oo.png">
+        <img src="images/poco.png">
+    </div>
+
+    <!-- ELECTRO BRANDS -->
+    <h2 class="section-title">Electro Product Brands</h2>
+
+    <div class="brand-grid">
+        <img src="images/lg.png">
+        <img src="images/panasonic.png">
+        <img src="images/voltas.png">
+        <img src="images/bosch.png">
+        <img src="images/daikin.png">
+        <img src="images/haier.png">
+        <img src="images/carrier.png">
+        <img src="images/hitachi.png">
+        <img src="images/sony.png">
+        <img src="images/gooerj.png">
+        <img src="images/philips.png">
+        <img src="images/svmsung.png">
+    </div>
+
+    <!-- WATCH BRANDS -->
+    <h2 class="section-title">Gaged Brands</h2>
+
+    <div class="brand-grid">
+        <img src="images/realme.png">
+        <img src="images/mi.png">
+        <img src="images/boat.png">
+        <img src="images/rl.png">
+        <img src="images/fastrack.png">
+        <img src="images/titian.png">
+        <img src="images/seiko.png">
+        <img src="images/rolex.png">
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">
+            <img src="images/tech logo.png">
+            <h2>Tech Company</h2>
+        </div>
+
+        <div class="footer-box">
+            <h3>Company</h3>
+            <p>About Us</p>
+            <p>Services</p>
+            <p>Community</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Webinars</p>
+            <p>Feedback</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Links</h3>
+            <p>Course</p>
+            <p>Service</p>
+            <p>All in One</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p>📞 +91 78989879034</p>
+            <p>📧 nazer2000@gmail.com</p>
+        </div>
+    </footer>
+
+</body>
+</html>
